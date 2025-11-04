@@ -1,0 +1,74 @@
+body {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(38, 36, 36);
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    position: relative;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 30px;
+    padding: 10px 0;
+    transition: 0.8s;
+
+}
+
+.navbar a:hover {
+    color: aqua;
+
+    transform: translateY(20px);
+}
+
+.navbar a::before {
+
+    top: 20px;
+    transition: 0.8s;
+    content: "";
+    position: absolute;
+    background-color: aqua;
+    height: 4px;
+    width: 0%;
+}
+
+
+
+.navbar a:hover::before {
+
+    width: 100%;
+}
+
+.btn {
+    overflow: hidden;
+    position: relative;
+    position: absolute;
+    top: 200px;
+    width: 200px;
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+
+}
+
+.btn::before {
+    transition: 0.8s ease;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    content: "";
+    width: 0px;
+    height: 100%;
+    background-color: aqua;
+}
+
+.btn:hover.btn::before {
+    width: 200px;
+
+}
